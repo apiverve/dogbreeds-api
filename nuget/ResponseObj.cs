@@ -64,6 +64,12 @@ namespace APIVerve.API.DogBreeds
 
         [JsonProperty("traits")]
         public string[] Traits { get; set; }
+
+        [JsonProperty("isCrossbreed")]
+        public bool? IsCrossbreed { get; set; }
+
+        [JsonProperty("parentBreeds")]
+        public object ParentBreeds { get; set; }
     }
 
     public partial class Height

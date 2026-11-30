@@ -392,7 +392,9 @@ using (var apiClient = new DogBreedsAPIClient("[YOUR_API_KEY]"))
           "determined",
           "gentle",
           "intelligent"
-        ]
+        ],
+        "isCrossbreed": false,
+        "parentBreeds": null
       }
     ]
   }
