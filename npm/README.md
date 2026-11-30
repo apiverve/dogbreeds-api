@@ -145,7 +145,9 @@ async function makeRequest() {
           "determined",
           "gentle",
           "intelligent"
-        ]
+        ],
+        "isCrossbreed": false,
+        "parentBreeds": null
       }
     ]
   }

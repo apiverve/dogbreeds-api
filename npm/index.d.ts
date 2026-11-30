@@ -31,13 +31,15 @@ declare module '@apiverve/dogbreeds' {
   }
   
   interface FoundBreed {
-      name:     null | string;
-      weight:   Weight;
-      height:   Height;
-      bredFor:  null | string;
-      group:    null | string;
-      lifeSpan: LifeSpan;
-      traits:   (null | string)[];
+      name:         null | string;
+      weight:       Weight;
+      height:       Height;
+      bredFor:      null | string;
+      group:        null | string;
+      lifeSpan:     LifeSpan;
+      traits:       (null | string)[];
+      isCrossbreed: boolean | null;
+      parentBreeds: null;
   }
   
   interface Height {
