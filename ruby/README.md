@@ -99,7 +99,9 @@ client = APIVerve::Dogbreeds::Client.new(
           "determined",
           "gentle",
           "intelligent"
-        ]
+        ],
+        "isCrossbreed": false,
+        "parentBreeds": null
       }
     ]
   }
