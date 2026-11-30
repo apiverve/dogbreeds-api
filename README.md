@@ -237,7 +237,9 @@ A real response from the Dog Breeds API:
           "determined",
           "gentle",
           "intelligent"
-        ]
+        ],
+        "isCrossbreed": false,
+        "parentBreeds": null
       }
     ]
   }

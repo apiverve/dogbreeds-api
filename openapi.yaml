@@ -73,6 +73,8 @@ paths:
                         - determined
                         - gentle
                         - intelligent
+                      isCrossbreed: false
+                      parentBreeds: null
         '401':
           description: Your request was not authorized, or your API Key was invalid
         '404':
