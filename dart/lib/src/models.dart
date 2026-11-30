@@ -81,6 +81,8 @@ class DogbreedsDataFoundbreedsItem {
   String? group;
   DogbreedsDataFoundbreedsItemLifeSpan? lifeSpan;
   List<String>? traits;
+  bool? isCrossbreed;
+  dynamic parentBreeds;
 
   DogbreedsDataFoundbreedsItem({
     this.name,
@@ -90,6 +92,8 @@ class DogbreedsDataFoundbreedsItem {
     this.group,
     this.lifeSpan,
     this.traits,
+    this.isCrossbreed,
+    this.parentBreeds,
   });
 
   factory DogbreedsDataFoundbreedsItem.fromJson(Map<String, dynamic> json) => DogbreedsDataFoundbreedsItem(
@@ -100,6 +104,8 @@ class DogbreedsDataFoundbreedsItem {
       group: json['group'],
       lifeSpan: json['life_span'] != null ? DogbreedsDataFoundbreedsItemLifeSpan.fromJson(json['life_span']) : null,
       traits: (json['traits'] as List?)?.cast<String>(),
+      isCrossbreed: json['isCrossbreed'],
+      parentBreeds: json['parentBreeds'],
     );
 }
 

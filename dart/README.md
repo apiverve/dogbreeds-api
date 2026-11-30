@@ -13,7 +13,7 @@ Add this to your `pubspec.yaml`:
 
 ```yaml
 dependencies:
-  apiverve_dogbreeds: ^1.2.6
+  apiverve_dogbreeds: ^1.2.7
 ```
 
 Then run:
@@ -78,7 +78,9 @@ void main() async {
           "determined",
           "gentle",
           "intelligent"
-        ]
+        ],
+        "isCrossbreed": false,
+        "parentBreeds": null
       }
     ]
   }
