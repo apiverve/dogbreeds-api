@@ -95,7 +95,9 @@ $client = new Client(
           "determined",
           "gentle",
           "intelligent"
-        ]
+        ],
+        "isCrossbreed": false,
+        "parentBreeds": null
       }
     ]
   }
